@@ -1,0 +1,1 @@
+Taruh foto galeri di sini, lalu isi "src" di js/data.js

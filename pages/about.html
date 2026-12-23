@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentang | Navisa</title>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../">
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="glow" aria-hidden="true"></div>
+<header>
+  <a class="logo" href="../index.html">Navisa</a>
+  <button id="menu" type="button" aria-expanded="false" aria-label="Buka menu">☰</button>
+  <nav id="nav"><a href="../index.html">Beranda</a><a href="about.html" class="on">Tentang</a><a href="achievements.html">Prestasi</a><a href="experiences.html">Pengalaman</a><a href="projects.html">Karya</a><a href="skills.html">Keahlian</a><a href="contact.html">Kontak</a></nav>
+  <div class="daypath" aria-hidden="true"><i id="daysun"></i></div>
+</header>
+<main>
+<section id="tentang" class="morning">
+  <h2>Kenalan, yuk</h2>
+  <p class="lead">Lima surat kecil tentang aku. Buka satu per satu.</p>
+  <div class="letters" id="letters"></div>
+</section>
+<section id="perjalanan" class="rose">
+  <h2>Jejak cahaya</h2>
+  <p class="lead">Gulir pelan-pelan, mataharinya ikut berjalan bersamamu.</p>
+  <div class="road" id="road">
+    <svg id="roadsvg" aria-hidden="true"><path id="roadbg"/><path id="roadlit"/><circle id="walker" r="11"/></svg>
+    <div id="stops"></div>
+  </div>
+  </section>
+</main>
+<footer>Navisa · Precious First Light · 2026</footer>
+<dialog id="dlg">
+  <button id="close" type="button" aria-label="Tutup">×</button>
+  <h3 id="dtitle"></h3>
+  <div id="dbody"></div>
+</dialog>
+<script src="../js/data.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>

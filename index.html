@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precious First Light | Navisa</title>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-root="">
+<div id="intro">
+  <div class="intro-sun"></div>
+  <div class="intro-land"></div>
+  <p>Sebentar, cahayanya sedang terbit…</p>
+  <button type="button">Lewati</button>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="glow" aria-hidden="true"></div>
+<header>
+  <a class="logo" href="index.html">Navisa</a>
+  <button id="menu" type="button" aria-expanded="false" aria-label="Buka menu">☰</button>
+  <nav id="nav"><a href="index.html" class="on">Beranda</a><a href="pages/about.html">Tentang</a><a href="pages/achievements.html">Prestasi</a><a href="pages/experiences.html">Pengalaman</a><a href="pages/projects.html">Karya</a><a href="pages/skills.html">Keahlian</a><a href="pages/contact.html">Kontak</a></nav>
+  <div class="daypath" aria-hidden="true"><i id="daysun"></i></div>
+</header>
+<main>
+<section id="beranda" class="hero">
+  <div class="hero-text">
+    <h1 aria-label="Precious First Light"><span class="split">Precious</span><span class="split">First Light</span></h1>
+    <p class="sub">Cahaya pertama yang indah</p>
+    <p>Aku <b>Nuril Ula Annavisah</b>, biasa dipanggil Navisa. Siswi RPL SMKN 2 Singosari yang sedang belajar membuat website dan aplikasi mobile.</p>
+    <p class="typing"><span id="type"></span></p>
+    <a class="btn" href="pages/projects.html">Lihat karyaku</a> <a class="btn alt" href="pages/about.html#perjalanan">Ikuti perjalananku</a>
+  </div>
+  <div class="window" id="window">
+    <div class="w-sun" id="wsun"></div>
+    <div class="w-hill back"></div><div class="w-hill front"></div>
+    <img src="assets/images/profile/profil.jpg" alt="Foto Navisa" onerror="this.remove()">
+  </div>
+</section>
+<section class="morning"><h2>Mau lihat yang mana dulu?</h2><div class="doors"><a class="door-card reveal" href="pages/about.html">Tentang</a><a class="door-card reveal" href="pages/achievements.html">Prestasi</a><a class="door-card reveal" href="pages/experiences.html">Pengalaman</a><a class="door-card reveal" href="pages/projects.html">Karya</a><a class="door-card reveal" href="pages/skills.html">Keahlian</a><a class="door-card reveal" href="pages/gallery.html">Galeri</a><a class="door-card reveal" href="pages/contact.html">Kontak</a></div></section>
+</main>
+<footer>Navisa · Precious First Light · 2026</footer>
+<dialog id="dlg">
+  <button id="close" type="button" aria-label="Tutup">×</button>
+  <h3 id="dtitle"></h3>
+  <div id="dbody"></div>
+</dialog>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
