@@ -391,3 +391,6 @@ const photos = [
   { judul: "Karang Taruna", src: "" },
   { judul: "Belajar RPL", src: "" }
 ];
+achievements.forEach((a, i) => a.no = i + 1);
+achievements.splice(6, 1); // Juara 1 Kelas 8E
+achievements.splice(5, 1); // Bintang Kelas 9D kedua

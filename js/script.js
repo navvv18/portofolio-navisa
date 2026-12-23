@@ -66,7 +66,7 @@ if ($("#line")) photos.forEach(p => {
 /* ---------- halaman prestasi: piagam berputar ---------- */
 if ($("#stage")) {
   const root = document.body.dataset.root;
-  const face = i => `<span class="paper"><em>✦</em>Piagam<small>foto ${i + 1}.jpg</small><img src="${root}assets/images/sertifikat/${i + 1}.jpg" alt="" onerror="this.remove()"></span>`;
+  const face = i => `<span class="paper"><em>✦</em>Piagam<small>foto menyusul</small><img src="${root}assets/images/sertifikat/${i + 1}.jpg" alt="" onerror="this.remove()"></span>`;
   const detail = i => {
     const a = achievements[i];
     openStory(a.title, face(i) + `<p><b>${a.group}</b></p><p>${a.description}</p>`);
